@@ -19,7 +19,6 @@ to_excel_flag = 1
 
 technologies=[
 'TRA_FT_COA',
-'TRA_FT_AVG',
 'TRA_FT_DST',
 'TRA_FT_ELC',
 'TRA_FT_GSL',
@@ -42,6 +41,15 @@ technologies=[
 'HH2_DEL_TRA_GH2_D_1_NEW',
 'HH2_BLD_TRA_NEW',
 'HH2_BLD_TRA_NEW',
+'TRA_FT_DST_INT',
+'TRA_FT_LNG_INT',
+'TRA_FT_HFO_INT',
+'TRA_FT_AMM_INT_ELCSYS_CU',
+'TRA_FT_AMM_INT_ELCSYS_DT',
+'TRA_FT_MTH_INT',
+'HH2_DEL_TRA_LH2_INT_C_1_NEW',
+'HH2_DEL_TRA_LH2_INT_C_2_NEW',
+'HH2_DEL_TRA_LH2_INT_D_1_NEW',
 ]
 commodities_in = [
 'PRI_COA_HCO',
@@ -62,8 +70,6 @@ commodities_in = [
 'SYN_DST_kt',
 'PRI_OIL_KER_kt',
 'RNW_BIO_KER_FT',
-'PRI_OIL_AVG',
-'PRI_OIL_JTG',
 'SYN_MTH',
 'SYN_DST',
 'PRI_OIL_HFO',

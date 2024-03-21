@@ -3,8 +3,8 @@ import numpy as np
 import sqlite3
 
 database_name = "Temoa_Europe_solved.sqlite"
-sector_name = "_3_Electricity"
-years = np.array([2010,	2015, 2020, 2025, 2030,	2035, 2040, 2045, 2050])
+sector_name = "_6_Heat"
+years = np.array([2010,	2015, 2020, 2025, 2030,	2035, 2040,	2045, 2050])
 
 # Following 4 lines should be used to set the export results.
 # Set the flags to 1 to split by technologies/commodities, to 0 to not split.
@@ -18,91 +18,32 @@ commodities_out_flag = 1
 to_excel_flag = 1
 
 technologies=[
-'ELC_COA_EXS',
-'ELC_CHP_COA_EXS',
-'ELC_COA_PUL_NEW',
-'ELC_COA_CCO_NEW',
-'ELC_COA_PFB_NEW',
-'ELC_CHP_COA_NEW',
-'ELC_NGA_EXS',
-'ELC_CHP_NGA_EXS',
-'ELC_CHP_NGA_NEW',
-'ELC_NGA_CCY_ADV_NEW',
-'ELC_NGA_FCE_NEW',
-'ELC_OIL_EXS',
 'ELC_CHP_OIL_EXS',
-'ELC_OIL_MIX_TUR_NEW',
-'ELC_OIL_MIX_CCY_NEW',
-'ELC_OIL_GBL_NEW',
-'ELC_OIL_GPL_NEW',
-'ELC_HYD_CONV_EXS',
-'ELC_HYD_PUM_EXS',
-'ELC_HYD_DAM_HIG_NEW',
-'ELC_HYD_RUN_NEW',
-'ELC_HYD_PUM_NEW',
-'ELC_NUC_FIS_EXS',
-'ELC_NUC_FIS_LWR_NEW',
-'ELC_NUC_FIS_EPR_NEW',
-'ELC_NUC_FIS_FR_NEW',
-'ELC_NUC_FIS_ABWR_NEW',
-'ELC_NUC_FIS_ADS_TRU_NEW',
-'ELC_NUC_FIS_ADS_MA_NEW',
+'ELC_CHP_NGA_EXS',
+'ELC_CHP_COA_EXS',
 'ELC_CHP_BIO_EXS',
-'ELC_BIO_EXS',
-'ELC_BIO_GSF_CEN_NEW',
-'ELC_BIO_COM_CEN_NEW',
-'ELC_BIO_GSF_DEC_NEW',
-'ELC_BIO_COM_DEC_NEW',
-'ELC_BIO_GAS_NEW',
-'ELC_BIO_CRP_GSF_NEW',
-'ELC_BIO_CRP_COM_NEW',
-'ELC_BIO_MUN_INC_NEW',
-'ELC_CHP_BIO_NEW',
 'ELC_CHP_GEO_EXS',
-'ELC_GEO_EXS',
-'ELC_GEO_FLS_NEW',
-'ELC_GEO_BNY_NEW',
-'ELC_GEO_BNY_HIG_NEW',
-'ELC_WIN_ON_EXS',
-'ELC_WIN_ON_CEN_1_NEW',
-'ELC_WIN_ON_CEN_2_NEW',
-'ELC_WIN_ON_CEN_3_NEW',
-'ELC_WIN_ON_DEC_1_NEW',
-'ELC_WIN_ON_DEC_2_NEW',
-'ELC_WIN_ON_DEC_3_NEW',
-'ELC_WIN_OFF_NEW',
-'ELC_SOL_PV_EXS',
-'ELC_SOL_PV_CEN_NEW',
-'ELC_SOL_PV_DEC_1_NEW',
-'ELC_SOL_PV_DEC_2_NEW',
-'ELC_SOL_CSP_1_NEW',
-'ELC_SOL_CSP_2_NEW',
-'ELC_SOL_CSP_3_NEW',
-'ELC_SOL_CSP_4_NEW',
-'ELC_MAR_EXS',
-'ELC_MAR_WAV_NEW',
-'ELC_MAR_TDL_NEW',
-'ELC_COA_CCO_IG_CCS_NEW',
-'ELC_COA_CCO_FG_CCS_NEW',
-'ELC_COA_PUL_FG_CCS_NEW',
-'ELC_NGA_FG_CCS_NEW',
-'ELC_NGA_SOFC_CCS_NEW',
-'ELC_BIO_CRP_GSF_CCS_NEW',
-'ELC_BIO_CRP_COM_CCS_NEW',
-'ELC_BIO_GSF_CCS_NEW',
-'ELC_BIO_COM_CCS_NEW',
-'ELC_STG_CEN_BTT_NEW',
-'ELC_STG_DIS_BTT_NEW',
-'ELC_HH2_PEMFC_NEW',
-'IMP_ELC_AFR',
-'IMP_ELC_OEE',
-'IMP_ELC_RUS',
-'IMP_ELC_MEA',
-'IMP_ELC_CAC',
+'ELC_CHP_NGA_NEW',
+'ELC_CHP_COA_NEW',
+'ELC_CHP_BIO_NEW',
+'HET_OIL_EXS',
+'HET_NGA_EXS',
+'HET_COA_EXS',
+'HET_BIO_EXS',
+'HET_GEO_EXS',
+'HET_SOL_EXS',
+'HET_OIL_NEW',
+'HET_NGA_NEW',
+'HET_COA_NEW',
+'HET_BIO_NEW',
+'HET_GEO_NEW',
+'HET_SOL_NEW',
 ]
 commodities_in = [
 ]
-commodities_out = ['ELC_CEN','ELC_DIS','IMP_ELC_CEN']
+commodities_out = [
+'HET',
+]
 
 # Input
 
@@ -211,7 +152,6 @@ for i_comm in range(0, len(comm)):
     elif vflow_in_2050[i_comm] != 0:
         flag_zero = 1
 
-
     if flag_zero == 0:
         delete_index.append(i_comm)
 
@@ -228,7 +168,6 @@ for i_delete in range(0, len(delete_index)):
     vflow_in_2040.pop(delete_index[i_delete])
     vflow_in_2045.pop(delete_index[i_delete])
     vflow_in_2050.pop(delete_index[i_delete])
-
 
     for j_delete in range(0, len(delete_index)):
         delete_index[j_delete] = delete_index[j_delete] - 1
@@ -247,7 +186,6 @@ vflow_in_DF = pd.DataFrame(
         "2040": pd.Series(vflow_in_2040, dtype='float'),
         "2045": pd.Series(vflow_in_2045, dtype='float'),
         "2050": pd.Series(vflow_in_2050, dtype='float'),
-
     }
 )
 
@@ -400,8 +338,8 @@ vflow_out_DF = pd.DataFrame(
         "2030": pd.Series(vflow_out_2030, dtype='float'),
         "2035": pd.Series(vflow_out_2035, dtype='float'),
         "2040": pd.Series(vflow_out_2040, dtype='float'),
-        "2045": pd.Series(vflow_out_2045, dtype='float'),
-        "2050": pd.Series(vflow_out_2050, dtype='float')
+        "2045": pd.Series(vflow_out_2050, dtype='float'),
+        "2050": pd.Series(vflow_out_2050, dtype='float'),
     }
 )
 
