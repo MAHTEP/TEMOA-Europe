@@ -272,7 +272,7 @@ python database_postprocessing.py
 
 ## Troubleshooting
 
-- **Database Connection Errors:** Ensure the `.sqlite` files listed in `file` exist; relative paths are resolved from the folder the script is run from.
+- **Database Connection Errors:** Ensure the `.sqlite` files listed in `file` exist (they are not included in the repository and must be generated and solved first); relative paths are resolved from the folder the script is run from.
 - **No Scenarios Found:** Ensure the database has been solved with TEMOA, so that `output_objective` contains at least one scenario.
 - **No Data Found:** Ensure `tech_list`, the commodity lists, and `regions_list` are correctly specified, and that the corresponding outputs are set to `True` in `result_set`.
 - **Dummy Imports Detected:** The model is using dummy/backstop technologies to meet some demand or constraint; check the `check_dummies` sheet.
