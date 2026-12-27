@@ -1269,6 +1269,21 @@ def preprocess_database(sqlite_database):
                                f'{tbl} interpolated.',
                                time.time() - start_time))
 
+    # =====================================================================
+    # existing technologies: no vintages after the base year
+    # =====================================================================
+    tables = [name for name, in conn.execute(
+        "SELECT name FROM sqlite_master WHERE type='table'")]
+    for tbl in tables:
+        columns = [c[1] for c in conn.execute(f'PRAGMA table_info("{tbl}")')]
+        for col in ('tech', 'tech_or_group'):
+            if col in columns and 'vintage' in columns:
+                conn.execute(
+                    f'DELETE FROM "{tbl}" WHERE vintage > ? AND {col} IN '
+                    "(SELECT tech FROM technology WHERE sub_category = 'existing')",
+                    (int(base_year),))
+    conn.commit()
+
     print('_______________________________________________________________________')
 
     # =====================================================================
