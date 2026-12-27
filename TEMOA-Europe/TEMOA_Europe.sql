@@ -12102,7 +12102,7 @@ INSERT INTO "limit_annual_capacity_factor" VALUES('EU','UPS_HET_GAS_NGA',2005,'U
 INSERT INTO "limit_annual_capacity_factor" VALUES('EU','UPS_HET_OIL_RPG',2005,'UPS_HET','le',0.70,'');
 INSERT INTO "limit_annual_capacity_factor" VALUES('EU','UPS_HET_OIL_RPP',2005,'UPS_HET','le',0.70,'');
 INSERT INTO "limit_annual_capacity_factor" VALUES('EU','UPS_SEC_L2G_OFF',2010,'GAS_NGA','le',0.40,'');
-INSERT INTO "limit_annual_capacity_factor" VALUES('EU','UPS_SEC_L2G_ON',2005,'GAS_NGA','le',0.50,'');
+INSERT INTO "limit_annual_capacity_factor" VALUES('EU','UPS_SEC_L2G_ON',2005,'GAS_NGA','le',0.55,'');
 
 CREATE TABLE limit_capacity (
     region       TEXT,
