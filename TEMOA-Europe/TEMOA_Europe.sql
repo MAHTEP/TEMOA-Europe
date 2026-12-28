@@ -11725,6 +11725,9 @@ INSERT INTO "limit_activity_share" VALUES('EU',2025,'IND_OTH_SB_COG_GRP','IND_OT
 INSERT INTO "limit_activity_share" VALUES('EU',2025,'IND_OTH_SB_LPG_GRP','IND_OTH_SB_GRP','le',0.05,'');
 INSERT INTO "limit_activity_share" VALUES('EU',2025,'IND_OTH_SB_BIO_GRP','IND_OTH_SB_GRP','le',0.25,'');
 INSERT INTO "limit_activity_share" VALUES('EU',2025,'IND_OTH_SB_OTH_ELC_GRP','IND_OTH_SB_GRP','le',0.00,'');
+INSERT INTO "limit_activity_share" VALUES('EU',2050,'IND_OTH_SB_NGA_GRP','IND_OTH_SB_GRP','le',1.00,'');
+INSERT INTO "limit_activity_share" VALUES('EU',2050,'IND_OTH_SB_BIO_GRP','IND_OTH_SB_GRP','le',1.00,'');
+INSERT INTO "limit_activity_share" VALUES('EU',2050,'IND_OTH_SB_OTH_ELC_GRP','IND_OTH_SB_GRP','le',1.00,'');
 INSERT INTO "limit_activity_share" VALUES('EU',2025,'IND_OTH_OTH_HET_GRP','IND_OTH_OTH_GRP','ge',0.25,'');
 INSERT INTO "limit_activity_share" VALUES('EU',2050,'IND_OTH_OTH_HET_GRP','IND_OTH_OTH_GRP','ge',0.25,'');
 INSERT INTO "limit_activity_share" VALUES('EU',2010,'TRA_ROA_TRK_DST_GRP','TRA_ROA_TRK_GRP','ge',0.90,'');
@@ -11743,6 +11746,8 @@ INSERT INTO "limit_activity_share" VALUES('EU',2025,'IND_OTH_PH_COA_GRP','IND_OT
 INSERT INTO "limit_activity_share" VALUES('EU',2025,'IND_OTH_PH_COK_GRP','IND_OTH_PH_GRP','le',0.005,'');
 INSERT INTO "limit_activity_share" VALUES('EU',2025,'IND_OTH_PH_OTH_ELC_GRP','IND_OTH_PH_GRP','le',0.25,'');
 INSERT INTO "limit_activity_share" VALUES('EU',2025,'IND_OTH_PH_LPG_GRP','IND_OTH_PH_GRP','le',0.05,'');
+INSERT INTO "limit_activity_share" VALUES('EU',2050,'IND_OTH_PH_NGA_GRP','IND_OTH_PH_GRP','le',1.00,'');
+INSERT INTO "limit_activity_share" VALUES('EU',2050,'IND_OTH_PH_OTH_ELC_GRP','IND_OTH_PH_GRP','le',1.00,'');
 INSERT INTO "limit_activity_share" VALUES('EU',2010,'IND_OTH_OTH_HFO_GRP','IND_OTH_OTH_GRP','le',0.05,'');
 INSERT INTO "limit_activity_share" VALUES('EU',2010,'IND_OTH_OTH_OIL_GRP','IND_OTH_OTH_GRP','le',0.15,'');
 INSERT INTO "limit_activity_share" VALUES('EU',2010,'IND_OTH_OTH_NGA_GRP','IND_OTH_OTH_GRP','le',0.25,'');
@@ -11759,6 +11764,11 @@ INSERT INTO "limit_activity_share" VALUES('EU',2025,'IND_OTH_OTH_HET_GRP','IND_O
 INSERT INTO "limit_activity_share" VALUES('EU',2025,'IND_OTH_OTH_OTH_ELC_GRP','IND_OTH_OTH_GRP','le',0.25,'');
 INSERT INTO "limit_activity_share" VALUES('EU',2025,'IND_OTH_OTH_GEO_GRP','IND_OTH_OTH_GRP','le',0.05,'');
 INSERT INTO "limit_activity_share" VALUES('EU',2025,'IND_OTH_OTH_BIO_GRP','IND_OTH_OTH_GRP','le',0.10,'');
+INSERT INTO "limit_activity_share" VALUES('EU',2050,'IND_OTH_OTH_NGA_GRP','IND_OTH_OTH_GRP','le',1.00,'');
+INSERT INTO "limit_activity_share" VALUES('EU',2050,'IND_OTH_OTH_HET_GRP','IND_OTH_OTH_GRP','le',1.00,'');
+INSERT INTO "limit_activity_share" VALUES('EU',2050,'IND_OTH_OTH_OTH_ELC_GRP','IND_OTH_OTH_GRP','le',1.00,'');
+INSERT INTO "limit_activity_share" VALUES('EU',2050,'IND_OTH_OTH_GEO_GRP','IND_OTH_OTH_GRP','le',1.00,'');
+INSERT INTO "limit_activity_share" VALUES('EU',2050,'IND_OTH_OTH_BIO_GRP','IND_OTH_OTH_GRP','le',1.00,'');
 INSERT INTO "limit_activity_share" VALUES('EU',2010,'ELC_GEN_DST_GRP','ELC_GEN_GRP','le',0.036,'');
 INSERT INTO "limit_activity_share" VALUES('EU',2015,'ELC_GEN_DST_GRP','ELC_GEN_GRP','le',0.094,'');
 INSERT INTO "limit_activity_share" VALUES('EU',2020,'ELC_GEN_DST_GRP','ELC_GEN_GRP','le',0.152,'');
